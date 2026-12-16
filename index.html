@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Latihan Menyusun Judul PKM-PI</title>
+<meta name="claude:search" content="Latihan interaktif dalam bahasa Indonesia untuk menyusun dan menilai judul PKM-PI. Peserta mengisi empat kolom (mitra, masalah, teknologi, dampak), merangkai judul dari potongan jawaban, lalu mendapat skor 0 sampai 100 berdasarkan kata kerja penerapan, teknologi, tujuan atau dampak, dan mitra sasaran. Tampilan bersih berwarna terang dengan kartu bersudut membulat, mirip formulir simulasi.">
+<style>
+:root{--bg:#f6f6f4;--card:#fff;--ink:#17181a;--mut:#62666d;--line:#e3e4e6;--ok:#1d7a46;--okbg:#e6f4ea;--bad:#b3261e;--badbg:#fdeceb;--warn:#8a5a00;--warnbg:#fff4d6;--c1:#2f6db5;--c2:#c2610c;--c3:#7a4bc4;--c4:#1d7a46}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.45}
+.wrap{max-width:680px;margin:0 auto;padding:24px 16px 56px}
+h1{font-size:24px;margin:0 0 6px}
+.sub{color:var(--mut);margin:0 0 18px}
+.steps{display:flex;gap:8px;margin-bottom:16px;font-size:13px}
+.steps span{flex:1;text-align:center;padding:7px 4px;border-radius:999px;background:#ecebe8;color:var(--mut)}
+.steps span.on{background:var(--ink);color:#fff;font-weight:bold}
+.steps span.done{background:var(--okbg);color:var(--ok)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h2{font-size:16px;margin:0 0 12px}
+label{display:block;font-size:13px;font-weight:bold;color:#33363b;margin:14px 0 6px}
+input[type=text]{width:100%;border:1px solid #cfd1d4;border-radius:999px;padding:12px 16px;font:inherit;background:#fff}
+input[type=text]:focus,textarea:focus{outline:2px solid var(--c1);outline-offset:1px}
+.hint{font-size:12px;color:var(--mut);margin-top:4px}
+button{font:inherit;cursor:pointer}
+.btn{display:block;width:100%;margin-top:18px;background:#101010;color:#fff;border:0;border-radius:999px;padding:13px;font-weight:bold}
+.btn:hover{background:#2a2a2a}
+.btn2{background:#fff;color:var(--ink);border:1px solid #cfd1d4;border-radius:999px;padding:10px 16px;font-weight:bold}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.row .btn2{flex:1;min-width:140px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
+.chip{border:1.5px solid;border-radius:999px;padding:7px 13px;font-size:14px;background:#fff;text-align:left}
+.chip small{display:block;font-size:11px;font-weight:bold;opacity:.8}
+.k1{border-color:var(--c1);color:var(--c1)}.k2{border-color:var(--c2);color:var(--c2)}.k3{border-color:var(--c3);color:var(--c3)}.k4{border-color:var(--c4);color:var(--c4)}
+.kv{border-color:#444;color:#222;background:#f0efec}.kc{border-color:#aaa;color:#555;border-style:dashed}
+.chip:hover{background:#f7f7f7}
+.sec{font-size:12px;font-weight:bold;letter-spacing:.04em;color:var(--mut);margin:16px 0 2px;text-transform:uppercase}
+textarea{width:100%;min-height:96px;border:1.5px solid #cfd1d4;border-radius:14px;padding:12px 14px;font:inherit;font-size:17px;font-weight:bold;resize:vertical}
+.wc{font-size:12px;color:var(--mut);text-align:right;margin-top:4px}
+.wc.bad{color:var(--bad);font-weight:bold}
+.rumus{background:#f1f3f8;border-radius:12px;padding:10px 12px;font-size:13px;color:#33363b;margin-top:12px}
+.title{font-size:21px;font-weight:bold;line-height:1.3;margin:2px 0 14px}
+.score{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.big{font-size:44px;font-weight:bold;line-height:1}
+.big small{font-size:18px;color:var(--mut)}
+.badge{display:inline-block;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:bold}
+.crit{border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:10px}
+.crit .top{display:flex;justify-content:space-between;gap:10px;font-weight:bold;font-size:15px}
+.bar{height:7px;background:#ecebe8;border-radius:99px;margin:8px 0;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px}
+.w{display:inline-block;padding:1px 8px;border-radius:99px;font-size:13px;margin:2px 3px 2px 0}
+.w.y{background:var(--okbg);color:var(--ok)}.w.n{background:var(--badbg);color:var(--bad)}
+.tip{font-size:13px;color:var(--mut)}
+.chk{list-style:none;padding:0;margin:8px 0 0;font-size:14px}
+.chk li{padding:3px 0}
+.hide{display:none}
+.copied{font-size:13px;color:var(--ok);margin-top:8px;min-height:18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Latihan interaktif: Coba susun judul PKM-PI</h1>
+<p class="sub">Berikan satu permasalahan mitra, lalu susun menjadi judul PKM-PI dan lihat nilainya.</p>
+<div class="steps" id="steps"><span class="on">1. Isi kolom</span><span>2. Susun judul</span><span>3. Hasil dan nilai</span></div>
+
+<section class="card" id="s1">
+<h2>Simulasi penyusunan judul</h2>
+<form id="f1" autocomplete="off">
+<label for="mitra">1. Siapa mitra yang akan dibantu?</label>
+<input type="text" id="mitra" placeholder="contoh: UMKM keripik singkong" enterkeyhint="next">
+<label for="masalah">2. Apa permasalahan mitra?</label>
+<input type="text" id="masalah" placeholder="contoh: proses pengirisan masih manual dan lambat" enterkeyhint="next">
+<label for="tek">3. Teknologi apa yang akan diterapkan?</label>
+<input type="text" id="tek" placeholder="contoh: mesin pengiris semi otomatis" enterkeyhint="next">
+<label for="dampak">4. Apa dampak yang ingin dicapai?</label>
+<input type="text" id="dampak" placeholder="contoh: meningkatkan kapasitas produksi" enterkeyhint="go">
+<div class="hint" id="err1" style="color:var(--bad);min-height:18px"></div>
+<button class="btn" type="submit">Lanjut susun judul &rarr;</button>
+<div class="hint" style="text-align:center;margin-top:8px">Tekan Enter untuk pindah kolom. Enter di kolom terakhir untuk lanjut.</div>
+</form>
+</section>
+
+<section class="card hide" id="s2">
+<h2>Potongan jawabanmu</h2>
+<div class="chips" id="pieces"></div>
+<div class="sec">Kata kerja penerapan</div>
+<div class="chips" id="verbs"></div>
+<div class="sec">Kata penghubung</div>
+<div class="chips" id="conns"></div>
+<div class="sec">Judul PKM-PI kamu</div>
+<textarea id="judul" placeholder="Klik potongan di atas untuk menyusun judul, atau ketik langsung."></textarea>
+<div class="wc" id="wc">0 kata (maks. 20)</div>
+<div class="rumus"><b>Rumus:</b> Kata kerja penerapan + Teknologi + untuk Tujuan/dampak + pada Mitra sasaran.<br>Contoh: <i>Penerapan Mesin Pengaduk Otomatis untuk Meningkatkan Kapasitas Produksi pada UMKM Roti</i></div>
+<button class="btn" id="nilai">Nilai judul saya &rarr;</button>
+<div class="row"><button class="btn2" id="kosong" type="button">Kosongkan judul</button><button class="btn2" id="back1" type="button">&larr; Ubah isian</button></div>
+</section>
+
+<section class="card hide" id="s3">
+<h2>Judul yang kamu susun</h2>
+<div class="title" id="hasil"></div>
+<div class="score"><div class="big" id="skor"></div><div><span class="badge" id="pred"></span><div class="tip" id="predtip" style="margin-top:4px"></div></div></div>
+<div id="crits"></div>
+<h2 style="margin-top:18px">Cek aturan panduan</h2>
+<ul class="chk" id="rules"></ul>
+<div class="row"><button class="btn2" id="copy" type="button">Salin judul</button><button class="btn2" id="rev" type="button">&larr; Revisi judul</button><button class="btn2" id="again" type="button">Mulai lagi</button></div>
+<div class="copied" id="copied"></div>
+</section>
+</div>
+
+<script>
+(function(){
+var VERBS=['Penerapan','Implementasi','Optimalisasi','Pemanfaatan','Introduksi'];
+var CONNS=['untuk','pada','guna','melalui','dalam','di','serta'];
+var STOP=['yang','dan','untuk','pada','dari','dengan','guna','serta','atau','dalam','secara','melalui','agar','oleh','para','ini','itu','masih','sudah','akan','dapat','bisa','sebagai','terhadap','antara'];
+var IMPACT=['meningkat','mengurangi','menghemat','mempercepat','memperbaiki','menurunkan','menaikkan','mengoptimal','memperluas','mempermudah','efisien','kapasitas','kualitas','akurasi','produktivitas'];
+var $=function(id){return document.getElementById(id)};
+var data={};
+var ids=['mitra','masalah','tek','dampak'];
+
+function show(n){
+  ['s1','s2','s3'].forEach(function(k,i){$(k).classList.toggle('hide',i!==n-1)});
+  var sp=$('steps').children;
+  for(var i=0;i<3;i++){sp[i].className=i===n-1?'on':(i<n-1?'done':'')}
+  window.scrollTo(0,0);
+}
+// Step 1: Enter moves to next field
+ids.forEach(function(id,i){
+  $(id).addEventListener('keydown',function(e){
+    if(e.key==='Enter'){
+      e.preventDefault();
+      if(i<ids.length-1){$(ids[i+1]).focus()}else{$('f1').requestSubmit?$('f1').requestSubmit():submit1()}
+    }
+  });
+});
+$('f1').addEventListener('submit',function(e){e.preventDefault();submit1()});
+function submit1(){
+  var miss=[];
+  ids.forEach(function(id){data[id]=$(id).value.trim();if(!data[id])miss.push(id)});
+  if(miss.length){$('err1').textContent='Lengkapi semua kolom dulu ya.';$(miss[0]).focus();return}
+  $('err1').textContent='';
+  buildStep2();show(2);$('judul').focus();
+}
+function chip(cls,label,text,small){
+  var b=document.createElement('button');b.type='button';b.className='chip '+cls;
+  b.innerHTML=(small?'<small>'+small+'</small>':'')+'';
+  var t=document.createElement('span');t.textContent=label;b.appendChild(t);
+  b.addEventListener('click',function(){insert(text)});
+  return b;
+}
+function buildStep2(){
+  var p=$('pieces');p.innerHTML='';
+  p.appendChild(chip('k1',data.mitra,data.mitra,'Mitra'));
+  p.appendChild(chip('k2',data.masalah,data.masalah,'Masalah (acuan)'));
+  p.appendChild(chip('k3',data.tek,data.tek,'Teknologi'));
+  p.appendChild(chip('k4',data.dampak,data.dampak,'Dampak'));
+  var v=$('verbs');v.innerHTML='';VERBS.forEach(function(x){v.appendChild(chip('kv',x,x))});
+  var c=$('conns');c.innerHTML='';CONNS.forEach(function(x){c.appendChild(chip('kc',x,x))});
+  counter();
+}
+function insert(txt){
+  var ta=$('judul'),s=ta.selectionStart==null?ta.value.length:ta.selectionStart,e=ta.selectionEnd==null?s:ta.selectionEnd;
+  var before=ta.value.slice(0,s),after=ta.value.slice(e);
+  var pre=before&&!/\s$/.test(before)?' ':'',post=after&&!/^\s/.test(after)?' ':'';
+  ta.value=before+pre+txt+post+after;
+  var pos=(before+pre+txt+post).length;ta.focus();ta.setSelectionRange(pos,pos);counter();
+}
+function words(s){return s.trim()?s.trim().split(/\s+/):[]}
+function counter(){
+  var n=words($('judul').value).length;var w=$('wc');
+  w.textContent=n+' kata (maks. 20)';w.className='wc'+(n>20?' bad':'');
+}
+$('judul').addEventListener('input',counter);
+$('judul').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();evaluate()}});
+$('kosong').addEventListener('click',function(){$('judul').value='';counter();$('judul').focus()});
+$('back1').addEventListener('click',function(){show(1)});
+$('nilai').addEventListener('click',evaluate);
+$('rev').addEventListener('click',function(){show(2);$('judul').focus()});
+$('again').addEventListener('click',function(){ids.forEach(function(id){$(id).value=''});$('judul').value='';show(1);$('mitra').focus()});
+
+// Scoring
+function stem(w){
+  var pf=['meng','meny','mem','men','me','peng','peny','pem','pen','pe','ber','ter','di','ke','se'];
+  var sf=['kan','nya','lah','an','i'];
+  for(var i=0;i<pf.length;i++){if(w.indexOf(pf[i])===0&&w.length-pf[i].length>=4){w=w.slice(pf[i].length);break}}
+  for(var j=0;j<sf.length;j++){var s=sf[j];if(w.length-s.length>=4&&w.slice(-s.length)===s){w=w.slice(0,-s.length);break}}
+  return w;
+}
+function toks(s){
+  return s.toLowerCase().replace(/[^a-z0-9\s]/g,' ').split(/\s+/).filter(function(w){return w.length>=3&&STOP.indexOf(w)<0});
+}
+function same(a,b){
+  if(a===b)return true;
+  var x=stem(a),y=stem(b);
+  if(x===y)return true;
+  if(x.length>=4&&y.length>=4&&(x.indexOf(y)===0||y.indexOf(x)===0))return true;
+  return false;
+}
+function coverage(piece,title){
+  var pt=toks(piece),tt=toks(title),hit=[],miss=[];
+  pt.forEach(function(w){var ok=tt.some(function(t){return same(w,t)});(ok?hit:miss).push(w)});
+  return {hit:hit,miss:miss,ratio:pt.length?hit.length/pt.length:0};
+}
+function tier(r){return r>=0.75?25:(r>=0.5?18:(r>=0.25?10:0))}
+function evaluate(){
+  var raw=$('judul').value.trim();
+  if(!raw){$('judul').focus();$('wc').textContent='Tulis judulmu dulu ya.';$('wc').className='wc bad';return}
+  var low=raw.toLowerCase(),first=(low.split(/\s+/)[0]||'').replace(/[^a-z]/g,'');
+  var crits=[];
+  // 1 kata kerja
+  var found=VERBS.filter(function(v){return low.indexOf(v.toLowerCase())>=0});
+  var s1=0,d1='';
+  if(found.length){s1=first===found[0].toLowerCase()||VERBS.some(function(v){return v.toLowerCase()===first})?25:20;
+    d1='<span class="w y">'+found[0]+'</span>'+(s1===25?'':'<span class="tip">Lebih baik jika kata kerja berada di awal judul.</span>')}
+  else{d1='<span class="w n">belum ada</span><span class="tip">Mulai judul dengan: '+VERBS.join(', ')+'.</span>'}
+  crits.push({n:'1. Kata kerja penerapan',s:s1,d:d1});
+  // 2-4
+  function cc(name,piece,tipMiss,extra){
+    var c=coverage(piece,raw),s=tier(c.ratio);
+    var d=c.hit.map(function(w){return '<span class="w y">'+w+'</span>'}).join('')+c.miss.map(function(w){return '<span class="w n">'+w+'</span>'}).join('');
+    if(extra&&extra.fn){var r=extra.fn(s,c);s=r.s;d+=r.d}
+    if(s<25&&!(extra&&extra.skipTip))d+='<div class="tip">'+tipMiss+'</div>';
+    return {n:name,s:s,d:d};
+  }
+  crits.push(cc('2. Teknologi / IPTEK',data.tek,'Cantumkan teknologi dari isianmu secara jelas di judul (kata merah belum muncul).'));
+  crits.push(cc('3. Tujuan atau dampak',data.dampak,'Tulis perubahan yang diharapkan, misalnya meningkatkan kapasitas atau mengurangi waktu produksi.',{fn:function(s,c){
+    if(s===0&&IMPACT.some(function(k){return low.indexOf(k)>=0})){return {s:8,d:'<div class="tip">Ada kata dampak, tetapi belum sesuai isianmu.</div>'}}
+    return {s:s,d:''}}}));
+  crits.push(cc('4. Mitra sasaran',data.mitra,'Sebut siapa penerima manfaat, misalnya "pada UMKM roti".'));
+  var total=crits.reduce(function(a,c){return a+c.s},0);
+  $('hasil').textContent=raw.toUpperCase();
+  $('skor').innerHTML=total+'<small> / 100</small>';
+  var pb=$('pred'),pt=$('predtip');
+  var lab,bg,fg,t;
+  if(total>=90){lab='Sangat baik';bg='var(--okbg)';fg='var(--ok)';t='Keempat unsur rumus sudah lengkap.'}
+  else if(total>=75){lab='Baik';bg='var(--okbg)';fg='var(--ok)';t='Tinggal sedikit penyempurnaan.'}
+  else if(total>=50){lab='Cukup';bg='var(--warnbg)';fg='var(--warn)';t='Beberapa unsur belum lengkap. Lihat catatan di bawah.'}
+  else{lab='Perlu diperbaiki';bg='var(--badbg)';fg='var(--bad)';t='Susun ulang dengan rumus: kata kerja + teknologi + tujuan + mitra.'}
+  pb.textContent=lab;pb.style.background=bg;pb.style.color=fg;pt.textContent=t;
+  var h='';
+  crits.forEach(function(c){
+    var col=c.s>=20?'var(--ok)':(c.s>=10?'#d19a00':'var(--bad)');
+    h+='<div class="crit"><div class="top"><span>'+c.n+'</span><span>'+c.s+' / 25</span></div><div class="bar"><i style="width:'+(c.s/25*100)+'%;background:'+col+'"></i></div><div>'+c.d+'</div></div>';
+  });
+  $('crits').innerHTML=h;
+  var n=words(raw).length;
+  var rules=[
+   [n<=20,'Maksimal 20 kata (judulmu '+n+' kata)'],
+   [n>=6,'Cukup spesifik (minimal 6 kata)'],
+   [!/^(pengaruh|analisis|studi|kajian)\b/i.test(raw),'Tidak bernuansa penelitian (hindari awalan Pengaruh, Analisis, Studi, Kajian)']
+  ];
+  $('rules').innerHTML=rules.map(function(r){return '<li>'+(r[0]?'<b style="color:var(--ok)">&#10003;</b> ':'<b style="color:var(--bad)">&#10007;</b> ')+r[1]+'</li>'}).join('')+'<li class="tip">Panduan juga mewajibkan huruf kapital (sudah otomatis di atas), Bahasa Indonesia, dan tanpa akronim tidak baku.</li>';
+  $('copied').textContent='';
+  show(3);
+}
+$('copy').addEventListener('click',function(){
+  var t=$('hasil').textContent;
+  function ok(){$('copied').textContent='Judul disalin. Tempel di Idea Board atau chat.'}
+  function fail(){$('copied').textContent='Tidak bisa menyalin otomatis. Blok dan salin judul di atas secara manual.'}
+  try{navigator.clipboard.writeText(t).then(ok,fail)}catch(e){fail()}
+});
+})();
+</script>
+</body>
+</html>
